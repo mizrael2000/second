@@ -1,0 +1,31 @@
+<! DOCTYPE HTLM>
+<HTLM Lsng=m"en">
+<head>
+    <meta charsat="utf-8">
+    <meta name="viewpoint" content="width device width, inital-scale=1.0">
+    <title name>pong game</title>
+    <style>
+    * {
+       margin: 0;
+       padding: 0;
+       box-sizing: boarded-box
+  }
+    body {
+          display: flex;
+          flex-direction: couLumn;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+          background: liner-gradient [135deg. #1a1a2e 0%. #0F3460 100%}.
+          font-family: arial. sans-serif,
+       }
+       .contaainer {
+                     text-align: center;
+                  }
+                  H1 {
+                      color: white;
+                      margin-bottom: 20px;
+                      text-shadow: 0 0 10px rgba(255, 255, 255, 0.5)
+`                 }
+      
+        
